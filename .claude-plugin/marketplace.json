@@ -22,7 +22,8 @@
         "ad-performance"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-tiktok-ads-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-tiktok-ads-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
