@@ -1,0 +1,28 @@
+{
+  "name": "porter-tiktok-ads",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-tiktok-ads",
+      "displayName": "TikTok Ads by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Compare TikTok Ads campaigns by spend, conversions and CPA. Identify which campaigns improved efficiency and which need a closer look.",
+      "category": "marketing",
+      "tags": [
+        "tiktok-ads",
+        "paid-social",
+        "conversions",
+        "cpa",
+        "tiktok",
+        "ad-performance"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-tiktok-ads-plugin"
+    }
+  ]
+}
