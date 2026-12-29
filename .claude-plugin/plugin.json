@@ -1,7 +1,7 @@
 {
   "name": "porter-tiktok-ads",
   "displayName": "TikTok Ads by Porter Metrics",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "license": "LicenseRef-Proprietary",
   "description": "Compare TikTok Ads campaigns by spend, conversions and CPA. Identify which campaigns improved efficiency and which need a closer look.",
   "author": {
