@@ -48,4 +48,4 @@ Costs are in the ad account's currency.
   The only source today is the Seller Center export.
 - Excluding a creative or removing a product from a GMV Max campaign. There is no
   action for it in `list_actions`.
-If the user needs either one, offer `request_feature`.
+If the user needs either one, say that Porter does not have it yet.
