@@ -7,7 +7,7 @@
 - `tiktok_ads.adgroup_create` / `tiktok_ads.adgroup_update` / `tiktok_ads.adgroup_status_update`
 - `tiktok_ads.ad_create` / `tiktok_ads.ad_update` / `tiktok_ads.ad_status_update`
 - `tiktok_ads.image_upload`, `tiktok_ads.video_upload` (public URL via `image_url`/`video_url`, or a local
-  file through `prepare_upload` — see `references/asset-upload-and-cover.md`), `tiktok_ads.video_suggest_cover`
+  file through `prepare_upload` — see `references/creative-uploads.md`), `tiktok_ads.video_suggest_cover`
 - `tiktok_ads.audience_file_upload` → `tiktok_ads.audience_create` / `tiktok_ads.audience_update`,
   `tiktok_ads.audience_lookalike_create`, `tiktok_ads.audience_delete` (see `references/custom-audiences.md`)
 - `tiktok_ads.comment_status_update` (hide/show), `tiktok_ads.comment_reply` (see `references/ad-comments.md`)

@@ -37,7 +37,7 @@ For anything else, describe the task to `list_actions(task="...")`. An empty res
 - `references/schema-ad-create.md`: schema ad create
 - `references/identity-requirement.md`: identity requirement
 - `references/budget-units.md`: budget units
-- `references/asset-upload-and-cover.md`: asset upload and cover
+- `references/creative-uploads.md`: asset upload and cover
 - `references/custom-audiences.md`: custom audiences
 - `references/ad-comments.md`: ad comments
 - `references/lead-forms.md`: lead forms

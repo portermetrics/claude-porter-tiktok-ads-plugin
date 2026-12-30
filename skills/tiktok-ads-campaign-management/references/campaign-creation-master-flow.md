@@ -33,7 +33,7 @@ advertiser discovery → identity (authorized TikTok account) → [video|image u
 **1. (video ads) Upload the creative and pick a cover**
 - `tiktok_ads.video_upload` with `{video_url, upload_type:"UPLOAD_BY_URL"}` →
   response `data[0].video_id`. The URL must be publicly fetchable by TikTok
-  (some hosts fail with `40914`). See `references/asset-upload-and-cover.md`.
+  (some hosts fail with `40914`). See `references/creative-uploads.md`.
 - `tiktok_ads.video_suggest_cover` with `{video_id}` → pick an `id` from the list to
   use as `image_ids` (the cover is required for `SINGLE_VIDEO`).
 

@@ -24,7 +24,7 @@ success (the charge is only settled then).
 | 400 / `40002` | `LOCATION_NOT_PERMITTED` | "Your account doesn't have permission to target this location": the ad account (its country/contract) cannot target that region — pick a location from `tiktok_ads.region_list` for this advertiser (e.g. a Colombian account cannot target the US without a TikTok rep) |
 | 400 / `40002` | `AUDIENCE_TOO_SMALL` | the lookalike's source audience has fewer than 1,000 matched people — pick a bigger source or wait for processing |
 | 400 / `40002` | `PAYMENT_REQUIRED` | "Complete payment to continue": the ad account has no payment method / contract accepted in Ads Manager — nothing can be created (even paused) until the user completes billing setup in https://ads.tiktok.com; not fixable from Porter |
-| 400 / `40914`, `40000` | `URL_FETCH_FAILED` | TikTok cannot fetch the `*_url` (hosts like Wikimedia answer 403 to TikTok's fetcher) — use a direct-download host, or upload the file itself (`references/asset-upload-and-cover.md`) |
+| 400 / `40914`, `40000` | `URL_FETCH_FAILED` | TikTok cannot fetch the `*_url` (hosts like Wikimedia answer 403 to TikTok's fetcher) — use a direct-download host, or upload the file itself (`references/creative-uploads.md`) |
 | 429 / `40100` | `RATE_LIMITED` | wait a few seconds and retry the same call once |
 | 401 / `40104`, `40105` | `TOKEN_INVALID` | Porter refreshes the token automatically; if it persists, reconnect with `connect_account()` |
 | 403 / `401xx` or `40001` "advertiser does not grant you /<endpoint> permission" | `PERMISSION_DENIED` + missing app permission | see below |
